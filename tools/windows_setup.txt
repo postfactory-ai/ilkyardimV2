@@ -1,0 +1,11 @@
+\
+Windows klasör yolu önerisi:
+E:\projeler\ilkyardimv2
+
+Komutlar:
+cd /d E:\projeler\ilkyardimv2
+flutter pub get
+flutter run
+
+Not: Proje klasör adında Türkçe karakter sorun çıkarsa:
+E:\projeler\ilkyardimv2  (öneri: ilkyardimv2)

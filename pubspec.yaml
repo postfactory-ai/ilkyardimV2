@@ -1,5 +1,5 @@
 name: ilkyardimv2
-description: Ilk Yardim V2
+description: İlk Yardım Acil Rehberi
 publish_to: "none"
 
 version: 1.0.0+1
@@ -11,8 +11,17 @@ dependencies:
   flutter:
     sdk: flutter
 
-  flutter_svg: ^2.0.9
+  # Acil ekran için
   url_launcher: ^6.3.0
+  share_plus: ^7.0.0
+  permission_handler: ^10.4.4
+  
+  # İstersen ek paketler (opsiyonel)
+  # vibration: ^2.0.0  # Panik butonu için titreşim
+  # permission_handler: ^10.4.4  # İzinler için
+  # geolocator: ^10.0.0  # Konum için
+
+  cupertino_icons: ^1.0.2
 
 dev_dependencies:
   flutter_test:

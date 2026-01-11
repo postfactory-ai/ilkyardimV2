@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- soft fill -->
+  <path d="M24 8c8 0 14 6 14 14s-6 18-14 18-14-10-14-18S16 8 24 8z"
+        fill="currentColor" opacity="0.15"/>
+
+  <!-- chest -->
+  <rect x="14" y="16" width="20" height="14" rx="6"
+        fill="none" stroke="currentColor" stroke-width="3"/>
+
+  <!-- hand -->
+  <path d="M20 20h8v4h-8z"
+        fill="currentColor" opacity="0.25"/>
+
+  <!-- rhythm -->
+  <path d="M12 34h6l3-6 4 10 3-6h8"
+        fill="none" stroke="currentColor" stroke-width="3"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

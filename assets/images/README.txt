@@ -1,0 +1,1 @@
+Bu klasöre görselleri ekleyebilirsiniz (örn. kategori ikonları, illüstrasyonlar).
